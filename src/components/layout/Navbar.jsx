@@ -61,7 +61,7 @@ export default function Navbar() {
         </ul>
 
         <div className="hidden items-center gap-3 md:flex">
-          <LanguageToggle />
+          <LanguageToggle variant="labeled" />
           <a
             href={siteConfig.cvUrl}
             download
@@ -74,7 +74,7 @@ export default function Navbar() {
         </div>
 
         <div className="flex items-center gap-2 md:hidden">
-          <LanguageToggle />
+          <LanguageToggle variant="compact" />
           <button
             type="button"
             onClick={() => setIsOpen(!isOpen)}
@@ -103,7 +103,15 @@ export default function Navbar() {
                 </a>
               </li>
             ))}
-            <li className="pt-2">
+
+            <li className="px-4 pt-3">
+              <p className="mb-2 text-xs font-medium uppercase tracking-wide text-slate-400">
+                {t.ui.languageToggle}
+              </p>
+              <LanguageToggle variant="full" />
+            </li>
+
+            <li className="px-4 pt-3">
               <a
                 href={siteConfig.cvUrl}
                 download

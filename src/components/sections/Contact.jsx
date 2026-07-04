@@ -37,7 +37,9 @@ export default function Contact() {
                     {t.ui.phone}
                   </p>
                   <a
-                    href={`tel:${contact.phone.replace(/\s/g, "")}`}
+                    href={`https://wa.me/${contact.whatsapp}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="text-base font-medium text-navy hover:text-purple-600"
                   >
                     {contact.phone}

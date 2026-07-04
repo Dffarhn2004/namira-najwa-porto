@@ -1,6 +1,6 @@
 export const siteConfig = {
   name: "Putri Namira Najwa",
-  cvUrl: "/cv.pdf",
+  cvUrl: "/CV.pdf",
 };
 
 export const languages = ["id", "en"];
@@ -16,11 +16,12 @@ export const content = {
       downloadCv: "Unduh CV",
       contactMe: "Hubungi Saya",
       sendEmail: "Kirim Email",
-      phone: "Telepon",
+      phone: "WhatsApp",
       email: "Email",
       address: "Alamat",
       scrollDown: "Scroll ke bawah",
       toggleMenu: "Buka menu",
+      languageToggle: "Ganti bahasa",
       designedWith: "Designed with ❤️",
       emailSubject: "Halo Putri Namira Najwa",
     },
@@ -46,19 +47,19 @@ export const content = {
         label: "Tentang Saya",
         title: "Kenali Saya Lebih Dekat",
         description:
-          "Mahasiswa Ilmu Aktuaria UGM yang percaya angka punya cerita — dan setiap masalah punya solusi jika dianalisis dengan teliti.",
+          "Mahasiswa Ilmu Aktuaria UGM yang percaya angka punya cerita  dan setiap masalah punya solusi jika dianalisis dengan teliti.",
       },
       achievements: {
         label: "Prestasi",
         title: "Prestasi & Penghargaan",
         description:
-          "Dari olimpiade nasional hingga kompetisi internasional — setiap medali adalah bukti dedikasi saya terhadap matematika.",
+          "Dari olimpiade nasional hingga kompetisi internasional  setiap medali adalah bukti dedikasi saya terhadap matematika.",
       },
       education: {
         label: "Pendidikan",
         title: "Perjalanan Akademik",
         description:
-          "Fondasi pendidikan yang membentuk cara berpikir analitis saya — dari madrasah unggulan hingga kampus impian.",
+          "Fondasi pendidikan yang membentuk cara berpikir analitis saya  dari madrasah unggulan hingga kampus impian.",
       },
       experience: {
         label: "Pengalaman",
@@ -80,7 +81,7 @@ export const content = {
         description:
           "Terbuka untuk beasiswa, magang, kolaborasi akademik, dan kesempatan organisasi. Mari berkenalan.",
         closing:
-          "Mari berkolaborasi — satu persamaan dalam satu waktu.",
+          "Mari berkolaborasi  satu persamaan dalam satu waktu.",
       },
     },
     about: {
@@ -88,12 +89,12 @@ export const content = {
         {
           key: "passion",
           label: "Apa yang Membuat Saya Bersemangat",
-          text: "Matematika bukan sekadar angka di kertas. Bagi saya, setiap soal olimpiade adalah teka-teki yang mengasah logika, ketelitian, dan ketahanan mental — keterampilan yang saya bawa ke dunia aktuaria.",
+          text: "Matematika bukan sekadar angka di kertas. Bagi saya, setiap soal olimpiade adalah teka-teki yang mengasah logika, ketelitian, dan ketahanan mental  keterampilan yang saya bawa ke dunia aktuaria.",
         },
         {
           key: "interest",
           label: "Minat & Eksplorasi",
-          text: "Olimpiade matematika, analisis data, pemodelan keuangan, dan program sosial yang menyentuh langsung masyarakat — dari Homestay hingga edukasi anak-anak.",
+          text: "Olimpiade matematika, analisis data, pemodelan keuangan, dan program sosial yang menyentuh langsung masyarakat  dari Homestay hingga edukasi anak-anak.",
         },
         {
           key: "goals",
@@ -135,7 +136,7 @@ export const content = {
         year: "2026",
         title: "Bronze Medal American Mathematics Olympiad",
         rank: "Perunggu",
-        context: "Kompetisi matematika tingkat internasional — perwakilan Indonesia.",
+        context: "Kompetisi matematika tingkat internasional  perwakilan Indonesia.",
       },
       {
         year: "2025",
@@ -159,7 +160,7 @@ export const content = {
         year: "2025",
         title: "KOSSMI (Kompetisi Sains SMA/M Madrasah Indonesia)",
         rank: "Semifinalis",
-        context: "Kompetisi sains madrasah — lolos ke babak semifinal.",
+        context: "Kompetisi sains madrasah  lolos ke babak semifinal.",
       },
     ],
     education: [
@@ -220,12 +221,17 @@ export const content = {
       { name: "Canva", level: 80, levelLabel: "Fasih" },
     ],
     contact: {
-      phone: "+62 812-XXXX-XXXX",
+      phone: "+62 822-8675-9432",
+      whatsapp: "6282286759432",
       email: "putri.namiranajwa@gmail.com",
       address: "Yogyakarta, Indonesia",
       socials: [
         { platform: "LinkedIn", url: "https://linkedin.com", icon: "linkedin" },
-        { platform: "Instagram", url: "https://instagram.com", icon: "instagram" },
+        {
+          platform: "Instagram",
+          url: "https://www.instagram.com/_najwaae?igsh=MTRqa211Z2xtbTN1Nw==",
+          icon: "instagram",
+        },
         { platform: "GitHub", url: "https://github.com", icon: "github" },
       ],
     },
@@ -241,11 +247,12 @@ export const content = {
       downloadCv: "Download CV",
       contactMe: "Contact Me",
       sendEmail: "Send Email",
-      phone: "Phone",
+      phone: "WhatsApp",
       email: "Email",
       address: "Address",
       scrollDown: "Scroll down",
       toggleMenu: "Toggle menu",
+      languageToggle: "Switch language",
       designedWith: "Designed with ❤️",
       emailSubject: "Hello Putri Namira Najwa",
     },
@@ -271,19 +278,19 @@ export const content = {
         label: "About Me",
         title: "Get to Know Me",
         description:
-          "A UGM Actuarial Science student who believes numbers tell stories — and every problem has a solution when analyzed with care.",
+          "A UGM Actuarial Science student who believes numbers tell stories  and every problem has a solution when analyzed with care.",
       },
       achievements: {
         label: "Achievements",
         title: "Awards & Honors",
         description:
-          "From national olympiads to international competitions — every medal reflects my dedication to mathematics.",
+          "From national olympiads to international competitions  every medal reflects my dedication to mathematics.",
       },
       education: {
         label: "Education",
         title: "Academic Journey",
         description:
-          "The educational foundation that shaped my analytical thinking — from an elite madrasah to my dream university.",
+          "The educational foundation that shaped my analytical thinking  from an elite madrasah to my dream university.",
       },
       experience: {
         label: "Experience",
@@ -304,7 +311,7 @@ export const content = {
         title: "Let's Connect",
         description:
           "Open to scholarships, internships, academic collaborations, and organizational opportunities. Let's connect.",
-        closing: "Let's solve problems together — one equation at a time.",
+        closing: "Let's solve problems together  one equation at a time.",
       },
     },
     about: {
@@ -312,12 +319,12 @@ export const content = {
         {
           key: "passion",
           label: "What Drives Me",
-          text: "Mathematics is more than numbers on paper. Every olympiad problem is a puzzle that sharpens logic, precision, and mental resilience — skills I carry into the world of actuarial science.",
+          text: "Mathematics is more than numbers on paper. Every olympiad problem is a puzzle that sharpens logic, precision, and mental resilience  skills I carry into the world of actuarial science.",
         },
         {
           key: "interest",
           label: "Interests & Exploration",
-          text: "Mathematics olympiad, data analysis, financial modeling, and social programs that reach communities directly — from Homestay to teaching children.",
+          text: "Mathematics olympiad, data analysis, financial modeling, and social programs that reach communities directly  from Homestay to teaching children.",
         },
         {
           key: "goals",
@@ -359,7 +366,7 @@ export const content = {
         year: "2026",
         title: "Bronze Medal American Mathematics Olympiad",
         rank: "Bronze Medal",
-        context: "International mathematics competition — representing Indonesia.",
+        context: "International mathematics competition  representing Indonesia.",
       },
       {
         year: "2025",
@@ -369,13 +376,13 @@ export const content = {
       },
       {
         year: "2025",
-        title: "Gebyar Matematika — Lambung Mangkurat University",
+        title: "Gebyar Matematika  Lambung Mangkurat University",
         rank: "2nd Place",
         context: "Competed against hundreds of participants from across Indonesia.",
       },
       {
         year: "2024",
-        title: "Gebyar Matematika — Lambung Mangkurat University",
+        title: "Gebyar Matematika  Lambung Mangkurat University",
         rank: "3rd Place",
         context: "Proof of consistency at the same competition, one year prior.",
       },
@@ -383,7 +390,7 @@ export const content = {
         year: "2025",
         title: "KOSSMI (Indonesian Madrasah Science Competition)",
         rank: "Semifinalist",
-        context: "National madrasah science competition — advanced to the semifinals.",
+        context: "National madrasah science competition  advanced to the semifinals.",
       },
     ],
     education: [
@@ -444,12 +451,17 @@ export const content = {
       { name: "Canva", level: 80, levelLabel: "Fluent" },
     ],
     contact: {
-      phone: "+62 812-XXXX-XXXX",
+      phone: "+62 822-8675-9432",
+      whatsapp: "6282286759432",
       email: "putri.namiranajwa@gmail.com",
       address: "Yogyakarta, Indonesia",
       socials: [
         { platform: "LinkedIn", url: "https://linkedin.com", icon: "linkedin" },
-        { platform: "Instagram", url: "https://instagram.com", icon: "instagram" },
+        {
+          platform: "Instagram",
+          url: "https://www.instagram.com/_najwaae?igsh=MTRqa211Z2xtbTN1Nw==",
+          icon: "instagram",
+        },
         { platform: "GitHub", url: "https://github.com", icon: "github" },
       ],
     },
