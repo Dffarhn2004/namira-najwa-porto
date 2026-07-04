@@ -1,9 +1,11 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import Image from "next/image";
 import { Menu, X, Download } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
 import { siteConfig } from "@/data/portfolio";
+import { seoConfig } from "@/lib/seo";
 import LanguageToggle from "@/components/ui/LanguageToggle";
 
 export default function Navbar() {
@@ -38,9 +40,17 @@ export default function Navbar() {
             e.preventDefault();
             handleNavClick("#home");
           }}
-          className="shrink-0 font-heading text-lg font-bold text-navy"
+          className="flex shrink-0 items-center gap-2"
+          aria-label={siteConfig.name}
         >
-          PN<span className="text-purple-600">.</span>
+          <Image
+            src={seoConfig.logo}
+            alt={seoConfig.logoAlt}
+            width={44}
+            height={44}
+            className="h-9 w-9 object-contain sm:h-10 sm:w-10"
+            priority
+          />
         </a>
 
         <ul className="hidden items-center gap-6 lg:flex xl:gap-8">

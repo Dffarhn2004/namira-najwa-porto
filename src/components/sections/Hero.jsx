@@ -86,12 +86,12 @@ export default function Hero() {
             <div className="absolute -inset-4 rounded-[2rem] bg-gradient-to-br from-purple-400/30 to-navy/20 blur-2xl" />
             <div className="glass relative overflow-hidden rounded-[2rem] p-2 shadow-xl">
               <Image
-                src="/profile.svg"
+                src={siteConfig.heroImage}
                 alt={siteConfig.name}
                 width={400}
                 height={480}
                 priority
-                className="h-[320px] w-[280px] rounded-[1.5rem] object-cover md:h-[420px] md:w-[340px]"
+                className="h-[320px] w-[280px] rounded-[1.5rem] object-cover object-top md:h-[420px] md:w-[340px]"
               />
             </div>
           </div>

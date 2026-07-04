@@ -1,6 +1,7 @@
 export const siteConfig = {
   name: "Putri Namira Najwa",
   cvUrl: "/CV.pdf",
+  heroImage: "/image-hero.png",
 };
 
 export const languages = ["id", "en"];
@@ -8,9 +9,9 @@ export const languages = ["id", "en"];
 export const content = {
   id: {
     meta: {
-      title: "Putri Namira Najwa | Personal Portfolio",
+      title: "Putri Namira Najwa | Mahasiswa Ilmu Aktuaria UGM",
       description:
-        "Portfolio pribadi Putri Namira Najwa, mahasiswa Ilmu Aktuaria dengan prestasi olimpiade matematika, pengalaman organisasi, dan passion di analisis kuantitatif.",
+        "Portfolio Putri Namira Najwa — mahasiswa Ilmu Aktuaria Universitas Gadjah Mada (UGM). Prestasi olimpiade matematika nasional & internasional, pengalaman organisasi, dan analisis kuantitatif.",
     },
     ui: {
       downloadCv: "Unduh CV",
@@ -223,7 +224,7 @@ export const content = {
     contact: {
       phone: "+62 822-8675-9432",
       whatsapp: "6282286759432",
-      email: "putri.namiranajwa@gmail.com",
+      email: "putrinamiranajwa15@gmail.com",
       address: "Yogyakarta, Indonesia",
       socials: [
         { platform: "LinkedIn", url: "https://linkedin.com", icon: "linkedin" },
@@ -239,9 +240,9 @@ export const content = {
 
   en: {
     meta: {
-      title: "Putri Namira Najwa | Personal Portfolio",
+      title: "Putri Namira Najwa | UGM Actuarial Science Student",
       description:
-        "Personal portfolio of Putri Namira Najwa, Actuarial Science student with mathematics olympiad achievements, organizational experience, and passion for quantitative analysis.",
+        "Portfolio of Putri Namira Najwa — Actuarial Science student at Universitas Gadjah Mada (UGM). National & international mathematics olympiad achievements, organizational leadership, and quantitative analysis.",
     },
     ui: {
       downloadCv: "Download CV",
@@ -453,7 +454,7 @@ export const content = {
     contact: {
       phone: "+62 822-8675-9432",
       whatsapp: "6282286759432",
-      email: "putri.namiranajwa@gmail.com",
+      email: "putrinamiranajwa15@gmail.com",
       address: "Yogyakarta, Indonesia",
       socials: [
         { platform: "LinkedIn", url: "https://linkedin.com", icon: "linkedin" },
